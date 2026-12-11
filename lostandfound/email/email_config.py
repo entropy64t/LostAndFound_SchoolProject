@@ -23,7 +23,7 @@ def otp_mail():
 
 
 def pwreset_subject():
-    return lang("email.pwreset.subject")
+    return Template(lang("email.pwreset.subject"))
 
 
 def pwreset_mail():
