@@ -24,12 +24,12 @@ msgstr ""
 
 #: lostandfound/email/email_config.py:18
 msgid "email.otp.subject"
-msgstr "Your LostAndFound code is $otp"
+msgstr "Your $appname code is $otp"
 
 #: lostandfound/email/email_config.py:22
 msgid "email.otp.content"
 msgstr ""
- "Use the following code to verify your LostAndFound account: \n"
+ "Use the following code to verify your $appname account: \n"
  "**$otp**\n"
  "\n"
  "The code is valid for **30 minutes**."
@@ -37,12 +37,12 @@ msgstr ""
 
 #: lostandfound/email/email_config.py:26
 msgid "email.pwreset.subject"
-msgstr "Your LostAndFound password reset link"
+msgstr "Your $appname password reset link"
 
 #: lostandfound/email/email_config.py:30
 msgid "email.pwreset.content"
 msgstr ""
- "Use the following link to reset your LostAndFound account password:\n"
+ "Use the following link to reset your $appname account password:\n"
  "$link\n"
  "\n"
  "The link is single-use only and valid for **30 minutes**."

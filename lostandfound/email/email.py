@@ -6,7 +6,7 @@ from email.mime.text import MIMEText
 
 from lostandfound.models import User
 
-from ..config import EMAIL_WHITELIST, USER_EMAIL_DOMAIN, FALLBACK_SENDER_ADDRESS, FALLBACK_SENDER_PASSWORD
+from ..config import EMAIL_WHITELIST, USER_EMAIL_DOMAIN, FALLBACK_SENDER_ADDRESS, FALLBACK_SENDER_PASSWORD, APP_NAME
 from .email_config import (
     CONTACT_FULLNAME,
     email_footer,
@@ -51,8 +51,8 @@ def send_email(to: str, subject: str, content: str):
 def send_otp(to: str, account: User, otp_plaintext: str):
     send_email(
         to,
-        otp_subject().substitute(otp=otp_plaintext),
-        otp_mail().substitute(otp=otp_plaintext)
+        otp_subject().substitute(otp=otp_plaintext, appname=APP_NAME),
+        otp_mail().substitute(otp=otp_plaintext, appname=APP_NAME)
         + email_footer().substitute(name=account.display_name, email=account.email),
     )
 
@@ -60,7 +60,7 @@ def send_otp(to: str, account: User, otp_plaintext: str):
 def send_pwreset(to: str, account: User, reset_link: str):
     send_email(
         to,
-        pwreset_subject(),
-        pwreset_mail().substitute(link=reset_link)
+        pwreset_subject().substitute(appname=APP_NAME),
+        pwreset_mail().substitute(link=reset_link, appname=APP_NAME)
         + email_footer().substitute(name=account.display_name, email=account.email),
     )
