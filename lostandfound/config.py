@@ -7,7 +7,7 @@ print(os.path.join(basedir, "..", ".env"))
 load_dotenv(os.path.join(basedir, "..", ".env"), verbose=True)
 
 # Flask application
-APP_NAME = "Lost&Found"
+APP_NAME = "Roman"
 TIMEZONE = os.environ["TIMEZONE"]
 DB_URI = os.environ["DB_URI"]
 SECRET_KEY = os.environ["SECRET_KEY"]
