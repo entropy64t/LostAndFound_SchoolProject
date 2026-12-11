@@ -4,12 +4,12 @@
 <head>
     {% include "common_head.html" %}
     <link rel="stylesheet" href="{{ url_for('static', filename='auth.css') }}">
-    <title>Reset password - Lost&amp;Found</title>
+    <title>Reset password - {{ APP_NAME }}</title>
 </head>
 
 <body>
     <div class="container">
-        <h1>Lost&amp;Found</h1>
+        <h1>{{ APP_NAME }}</h1>
         <div class="auth-wrapper" role="main">
             <h1>{{ lang("Reset password") }}</h1>
             <form class="auth-form" method="post">

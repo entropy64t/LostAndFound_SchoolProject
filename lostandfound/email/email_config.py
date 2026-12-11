@@ -4,9 +4,9 @@ from flask_babel import gettext as lang
 
 from lostandfound.utility.markdown import parse_markdown
 
-from ..config import SENDER_EMAIL_DOMAIN
+from ..config import SENDER_EMAIL_DOMAIN, APP_NAME
 
-NAME = "LostAndFound"
+NAME = APP_NAME
 
 NOREPLY_ADDRESS = f"noreply@{SENDER_EMAIL_DOMAIN}"
 NOREPLY_FULLNAME = f"{NAME} <{NOREPLY_ADDRESS}>"

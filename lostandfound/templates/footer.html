@@ -1,10 +1,7 @@
 <footer>
-    <div class="footer-left">
-        &copy; 2026 Lost&amp;Found
-    </div>
-
-    <div class="footer-right">
-        <a target="_blank" rel="privacy-policy" href="/static/privacy_policy.txt">{{ lang("Privacy policy") }}</a>
+    <div>
+        <span class="footer-copy">&copy; 2026 {{ APP_NAME }}</span>
+        <a target="_blank" rel="privacy-policy" href="/privacy_policy">{{ lang("Privacy policy") }}</a>
         {% if session.get('lang') == 'pl' %}
         <a href="{{ url_for('set_language', lang='en') }}">English</a>
         {% else %}

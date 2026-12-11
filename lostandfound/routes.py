@@ -36,6 +36,8 @@ def index():
         sender_replyto_address=CONTACT_ADDRESS,
     )
 
+def privacy_policy():
+    return render_template("privacy_policy.html")
 
 def set_language(lang):
     if lang in current_app.config["BABEL_SUPPORTED_LOCALES"]:
@@ -49,5 +51,6 @@ def load_user(user_id: str):
 
 def register_routes(app: Flask):
     app.add_url_rule("/", endpoint="index", view_func=index)
+    app.add_url_rule("/privacy_policy", endpoint="privacy_policy", view_func=privacy_policy)
     app.add_url_rule("/setlang/<lang>", endpoint="set_language", view_func=set_language)
     login.user_loader(load_user)

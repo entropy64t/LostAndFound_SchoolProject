@@ -7,7 +7,7 @@ from flask_babel import gettext as lang
 from flask_login import LoginManager
 from flask_sqlalchemy import SQLAlchemy
 
-from lostandfound.config import DB_URI, RESEND_API, SECRET_KEY, TIMEZONE
+from lostandfound.config import DB_URI, RESEND_API, SECRET_KEY, TIMEZONE, APP_NAME
 
 # Database, flask-login and babel init
 db = SQLAlchemy()
@@ -47,5 +47,9 @@ def create_app():
     routes.register_routes(app)
 
     app.secret_key = SECRET_KEY
+
+    @app.context_processor
+    def inject_app_name():
+        return dict(APP_NAME=APP_NAME)
 
     return app

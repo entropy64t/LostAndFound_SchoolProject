@@ -317,6 +317,10 @@ footer a:hover {
     color: #ffffff;
 }
 
+.footer-copy {
+    padding: 6px 10px;
+}
+
 .text-link {
     display: inline;
     color: var(--secondary);

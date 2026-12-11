@@ -18,8 +18,8 @@ Read the below section for details on how to deploy for development. Then see [C
     - `$ useful_cmds/db_setup.sh`
 2. Prepare Python and Flask
     - Create a venv and install `requirements.txt`
-    - Copy `server_secrets.py.template` to `server_secrets.py`
-    - Set environment variables required in `server_secrets.py` using `$ export varname="value"` or by placing them in a `.env` file in the project root directory
+    - Set the `APP_NAME` to be displayed across the UI, in `lostandfound/config.py`
+    - Set environment variables required in `config.py` using `$ export varname="value"` or by placing them in a `.env` file in the project root directory
         - `TIMEZONE` - your instance's timezone as an IANA timezone string
         - `RESEND_API` - a [Resend](https://resend.com) API key for sending automated emails from your domain (set to an empty string to use SMTP for email sending instead)
         - `SENDER_EMAIL_DOMAIN` - the domain name for sending emails, as configured in Resend

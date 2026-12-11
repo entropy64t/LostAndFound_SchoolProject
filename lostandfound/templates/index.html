@@ -3,14 +3,14 @@
 
 <head>
     {% include "common_head.html" %}
-    <title>Lost&amp;Found</title>
+    <title>{{ APP_NAME }}</title>
 </head>
 
 <body>
     {% include "navbar.html" %}
 
     <div class="container">
-        <h1>Lost&amp;Found</h1>
+        <h1>{{ APP_NAME }}</h1>
         <div class="content" role="main">
             <p>
                 <span style="font-weight: 700;">{{ total_reports }}</span> {{ lang("active reports") }},
