@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-10-15 07:39+0200\n"
+"POT-Creation-Date: 2026-12-13 11:54+0100\n"
 "PO-Revision-Date: 2026-05-26 19:16+0200\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: pl\n"
@@ -30,11 +30,10 @@ msgstr "Twój kod $appname to $otp"
 #: lostandfound/email/email_config.py:22
 msgid "email.otp.content"
 msgstr ""
- "Użyj tego kodu aby zweryfikować swoje konto $appname: \n"
- "**$otp**\n"
- "\n"
- "Kod jest ważny przez **30 minut**."
-
+"Użyj tego kodu aby zweryfikować swoje konto $appname: \n"
+"**$otp**\n"
+"\n"
+"Kod jest ważny przez **30 minut**."
 
 #: lostandfound/email/email_config.py:26
 msgid "email.pwreset.subject"
@@ -43,20 +42,18 @@ msgstr "Twój link do resetowania hasła"
 #: lostandfound/email/email_config.py:30
 msgid "email.pwreset.content"
 msgstr ""
- "Użyj tego linku aby zresetować hasło do swojego konta $appname:\n"
- "$link\n"
- "\n"
- "Link jest jednorazowy i ważny przez **30 minut**."
-
+"Użyj tego linku aby zresetować hasło do swojego konta $appname:\n"
+"$link\n"
+"\n"
+"Link jest jednorazowy i ważny przez **30 minut**."
 
 #: lostandfound/email/email_config.py:34
 msgid "email.footer"
 msgstr ""
- "\n"
- "Szczegóły:\n"
- "E-mail: $email\n"
- "Nazwa użytkownika: $name"
-
+"\n"
+"Szczegóły:\n"
+"E-mail: $email\n"
+"Nazwa użytkownika: $name"
 
 #: lostandfound/templates/all.html:14
 msgid "All items"
@@ -114,11 +111,11 @@ msgstr "Posiadasz już konto"
 msgid "Login"
 msgstr "Logowanie"
 
-#: lostandfound/templates/footer.html:7
+#: lostandfound/templates/footer.html:4
 msgid "Privacy policy"
 msgstr "Polityka prywatności"
 
-#: lostandfound/templates/footer.html:15
+#: lostandfound/templates/footer.html:12
 msgid "Give feedback"
 msgstr "Przekaż opinię"
 
@@ -153,42 +150,28 @@ msgstr "Zgłoszenia, w których oznaczono Cię jako prawdopodobnego właściciel
 #: lostandfound/templates/index.html:28
 msgid "index.instructions"
 msgstr ""
- "<p>Naciśnij <code>+</code> na górze strony,"
- " aby utworzyć zgłoszenie przedmiotu "
- "zgubionego lub znalezionego. <strong>Pożyczone "
- "przez Ciebie rzeczy powinny zostać "
- "oznaczone jako <code>znalezione</code>.</strong> "
- "Jeżeli nie można się z Tobą łatwo"
- " skontaktować przez szkolnego e-maila, "
- "proszę umieść informacje kontaktowe w "
- "opisie zgłoszenia.</p><p>Przeglądaj zgłoszenia, aby"
- " znaleźć zgłoszenia przeciwnego typu "
- "pasujące do Twojego przedmiotu. Alternatywnie"
- " możesz użyć jednego z dwóch "
- "przycisków powyżej, aby wyświetlić listę "
- "automatycznie wygenerowanych par zgłoszeń. Są"
- " one również wyświetlane na stronie "
- "szczegółów zgłoszenia.</p><p>Gdy znajdziesz "
- "zgłoszenie, które Twoim zdaniem opisuje "
- "zgubiony/znaleziony/pożyczony przez Ciebie "
- "przedmiot, skontaktuj się prywatnie z "
- "autorem zgłoszenia (korzystając z danych "
- "kontaktowych podanych w opisie, jeśli są"
- " dostępne) i umów odbiór. Po "
- "rozwiązaniu sprawy obie strony powinny "
- "usunąć odpowiadające sobie zgłoszenia.</p>"
-
+"<p>Naciśnij <code>+</code> na górze strony, aby utworzyć zgłoszenie "
+"przedmiotu zgubionego lub znalezionego. <strong>Pożyczone przez Ciebie "
+"rzeczy powinny zostać oznaczone jako <code>znalezione</code>.</strong> "
+"Jeżeli nie można się z Tobą łatwo skontaktować przez szkolnego e-maila, "
+"proszę umieść informacje kontaktowe w opisie zgłoszenia.</p><p>Przeglądaj"
+" zgłoszenia, aby znaleźć zgłoszenia przeciwnego typu pasujące do Twojego "
+"przedmiotu. Alternatywnie możesz użyć jednego z dwóch przycisków powyżej,"
+" aby wyświetlić listę automatycznie wygenerowanych par zgłoszeń. Są one "
+"również wyświetlane na stronie szczegółów zgłoszenia.</p><p>Gdy "
+"znajdziesz zgłoszenie, które Twoim zdaniem opisuje "
+"zgubiony/znaleziony/pożyczony przez Ciebie przedmiot, skontaktuj się "
+"prywatnie z autorem zgłoszenia (korzystając z danych kontaktowych "
+"podanych w opisie, jeśli są dostępne) i umów odbiór. Po rozwiązaniu "
+"sprawy obie strony powinny usunąć odpowiadające sobie zgłoszenia.</p>"
 
 #: lostandfound/templates/index.html:30
 msgid "index.contact"
 msgstr ""
- "<p>Aby zgłosić błąd lub zaproponować "
- "nową funkcję, otwórz zgłoszenie: <a "
- "style='color: var(--primary);' target='_blank' "
- "href='https://github.com/entropy64t/LostAndFound_SchoolProject'>GitHub</a>."
- " Aby uzyskać wsparcie, skontaktuj się "
- "z"
-
+"<p>Aby zgłosić błąd lub zaproponować nową funkcję, otwórz zgłoszenie: <a "
+"style='color: var(--primary);' target='_blank' "
+"href='https://github.com/entropy64t/LostAndFound_SchoolProject'>GitHub</a>."
+" Aby uzyskać wsparcie, skontaktuj się z"
 
 #: lostandfound/templates/account/delete.html:24
 #: lostandfound/templates/login.html:30
@@ -292,13 +275,11 @@ msgid "All"
 msgstr "Wszystko"
 
 #: lostandfound/templates/navbar.html:11 lostandfound/templates/new.html:37
-#: lostandfound/templates/report/index.html:19
 #: lostandfound/templates/report_render.html:30
 msgid "Lost"
 msgstr "Zgubione"
 
 #: lostandfound/templates/navbar.html:14 lostandfound/templates/new.html:44
-#: lostandfound/templates/report/index.html:21
 #: lostandfound/templates/report_render.html:31
 msgid "Found"
 msgstr "Znalezione"
@@ -330,12 +311,10 @@ msgstr "Instrukcja"
 #: lostandfound/templates/new.html:20
 msgid "index.short_instructions"
 msgstr ""
- "<strong>Pożyczone przez Ciebie rzeczy powinny"
- " zostać oznaczone jako <code>znalezione</code>."
- " </strong>Jeżeli nie można się z Tobą"
- " łatwo skontaktować przez szkolnego "
- "e-maila, proszę umieść informacje kontaktowe"
- " w opisie zgłoszenia."
+"<strong>Pożyczone przez Ciebie rzeczy powinny zostać oznaczone jako "
+"<code>znalezione</code>. </strong>Jeżeli nie można się z Tobą łatwo "
+"skontaktować przez szkolnego e-maila, proszę umieść informacje kontaktowe"
+" w opisie zgłoszenia."
 
 #: lostandfound/templates/new.html:27
 #: lostandfound/templates/report/edit.html:19
@@ -375,7 +354,6 @@ msgstr "Zgubione w"
 
 #: lostandfound/templates/new.html:103
 #: lostandfound/templates/report/edit.html:80
-#: lostandfound/templates/report/index.html:53
 #: lostandfound/templates/report_render.html:47
 #: lostandfound/templates/report_render.html:122
 msgid "Suspected owner"
@@ -429,7 +407,6 @@ msgstr "Znalezione w"
 msgid "Filter by name or description"
 msgstr "Filtruj po tytule lub opisie"
 
-#: lostandfound/templates/report/index.html:35
 #: lostandfound/templates/report_render.html:9
 #: lostandfound/templates/report_render.html:101
 msgid "Colour"
@@ -451,17 +428,14 @@ msgstr "Przez"
 msgid "Posted"
 msgstr "Utworzono"
 
-#: lostandfound/templates/report/index.html:29
 #: lostandfound/templates/report_render.html:94
 msgid "Category"
 msgstr "Przedmiot"
 
-#: lostandfound/templates/report/index.html:43
 #: lostandfound/templates/report_render.html:110
 msgid "Last seen"
 msgstr "Ostatnio widziane"
 
-#: lostandfound/templates/report/index.html:46
 #: lostandfound/templates/report_render.html:114
 msgid "common.at.location"
 msgstr "w"
@@ -602,53 +576,23 @@ msgstr ""
 
 #: lostandfound/templates/pwreset/index.html:28
 msgid "The reset token is incorrect, has been used, or has expired"
-msgstr ""
- "Link do resetowania hasła jest "
- "niepoprawny, został już użyty, albo "
- "wygasł"
+msgstr "Link do resetowania hasła jest niepoprawny, został już użyty, albo wygasł"
 
 #: lostandfound/templates/report/edit.html:14
-#: lostandfound/templates/report/index.html:78
 msgid "Edit report"
 msgstr "Edytuj zgłoszenie"
 
 #: lostandfound/templates/report/edit.html:16
-#: lostandfound/templates/report/index.html:23
 msgid "by"
 msgstr "przez"
 
 #: lostandfound/templates/report/edit.html:16
-#: lostandfound/templates/report/index.html:23
 msgid "posted"
 msgstr "utworzono"
 
 #: lostandfound/templates/report/edit.html:126
 msgid "Save"
 msgstr "Zapisz"
-
-#: lostandfound/templates/report/index.html:14
-msgid "Report details"
-msgstr "Szczegóły zgłoszenia"
-
-#: lostandfound/templates/report/index.html:64
-msgid "No description provided"
-msgstr "Brak dodatkowych informacji"
-
-#: lostandfound/templates/report/index.html:71
-msgid "Retrieve at"
-msgstr "Odzyskaj w"
-
-#: lostandfound/templates/report/index.html:83
-msgid "Are you sure you want to delete this report"
-msgstr "Czy na pewno chcesz usunąć to zgłoszenie"
-
-#: lostandfound/templates/report/index.html:84
-msgid "Delete report"
-msgstr "Usuń zgłoszenie"
-
-#: lostandfound/templates/report/index.html:93
-msgid "Matches with this report"
-msgstr "Zgłoszenia pasujące do tego"
 
 #: lostandfound/templates/verification/check.html:15
 #: lostandfound/templates/verification/index.html:15
@@ -660,11 +604,8 @@ msgid ""
 "Enter the code sent to the provided address. Also check your spam folder."
 " The code is valid for 30 minutes"
 msgstr ""
- "Wpisz kod wysłany na podany adres "
- "e-mail. Sprawdź również folder ze "
- "spamem. Kod jest ważny przez 30 "
- "minut"
-
+"Wpisz kod wysłany na podany adres e-mail. Sprawdź również folder ze "
+"spamem. Kod jest ważny przez 30 minut"
 
 #: lostandfound/templates/verification/check.html:20
 msgid "Verification code"
@@ -676,10 +617,7 @@ msgstr "Zatwierdź"
 
 #: lostandfound/templates/verification/check.html:25
 msgid "The entered code is incorrect or it has expired"
-msgstr ""
- "Link do resetowania hasła jest "
- "niepoprawny, został już użyty, albo "
- "wygasł"
+msgstr "Link do resetowania hasła jest niepoprawny, został już użyty, albo wygasł"
 
 #: lostandfound/templates/verification/check.html:29
 msgid "Message didn't arrive"
@@ -705,10 +643,8 @@ msgid ""
 "This address is only used to verify your account and must be part of the "
 "%(domain)s domain"
 msgstr ""
- "Ten adres e-mail zostanie użyty "
- "wyłącznie do weryfikacji Twojego konta i"
- " musi być w domenie %(domain)s"
-
+"Ten adres e-mail zostanie użyty wyłącznie do weryfikacji Twojego konta i "
+"musi być w domenie %(domain)s"
 
 #: lostandfound/templates/verification/index.html:29
 msgid "Verify"
@@ -719,3 +655,22 @@ msgid ""
 "The entered email address doesn't belong to the appropriate\n"
 "                    domain"
 msgstr "Wpisany adres e-mail nie jest w odpowiedniej domenie"
+
+#~ msgid "Report details"
+#~ msgstr "Szczegóły zgłoszenia"
+
+#~ msgid "No description provided"
+#~ msgstr "Brak dodatkowych informacji"
+
+#~ msgid "Retrieve at"
+#~ msgstr "Odzyskaj w"
+
+#~ msgid "Are you sure you want to delete this report"
+#~ msgstr "Czy na pewno chcesz usunąć to zgłoszenie"
+
+#~ msgid "Delete report"
+#~ msgstr "Usuń zgłoszenie"
+
+#~ msgid "Matches with this report"
+#~ msgstr "Zgłoszenia pasujące do tego"
+
