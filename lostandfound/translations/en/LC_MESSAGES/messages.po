@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-10-15 07:39+0200\n"
+"POT-Creation-Date: 2026-12-13 11:54+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: en\n"
@@ -29,11 +29,10 @@ msgstr "Your $appname code is $otp"
 #: lostandfound/email/email_config.py:22
 msgid "email.otp.content"
 msgstr ""
- "Use the following code to verify your $appname account: \n"
- "**$otp**\n"
- "\n"
- "The code is valid for **30 minutes**."
-
+"Use the following code to verify your $appname account: \n"
+"**$otp**\n"
+"\n"
+"The code is valid for **30 minutes**."
 
 #: lostandfound/email/email_config.py:26
 msgid "email.pwreset.subject"
@@ -42,20 +41,18 @@ msgstr "Your $appname password reset link"
 #: lostandfound/email/email_config.py:30
 msgid "email.pwreset.content"
 msgstr ""
- "Use the following link to reset your $appname account password:\n"
- "$link\n"
- "\n"
- "The link is single-use only and valid for **30 minutes**."
-
+"Use the following link to reset your $appname account password:\n"
+"$link\n"
+"\n"
+"The link is single-use only and valid for **30 minutes**."
 
 #: lostandfound/email/email_config.py:34
 msgid "email.footer"
 msgstr ""
- "\n"
- "Account details:\n"
- "Email: $email\n"
- "Name: $name"
-
+"\n"
+"Account details:\n"
+"Email: $email\n"
+"Name: $name"
 
 #: lostandfound/templates/all.html:14
 msgid "All items"
@@ -113,11 +110,11 @@ msgstr ""
 msgid "Login"
 msgstr ""
 
-#: lostandfound/templates/footer.html:7
+#: lostandfound/templates/footer.html:4
 msgid "Privacy policy"
 msgstr ""
 
-#: lostandfound/templates/footer.html:15
+#: lostandfound/templates/footer.html:12
 msgid "Give feedback"
 msgstr ""
 
@@ -152,42 +149,26 @@ msgstr ""
 #: lostandfound/templates/index.html:28
 msgid "index.instructions"
 msgstr ""
- "<p>If you have lost or found "
- "something, tap the <code>+</code> at the"
- " top to create a report. "
- "<strong>Items you have borrowed shall be"
- " marked <code>found</code>.</strong> In case "
- "you can't be easily reached by "
- "school email, please include contact "
- "details in the report "
- "description.</p><p>Browse reports to find ones"
- " of opposite type matching your item."
- " Alternatively, use one of the two"
- " buttons above to view a list "
- "of automatically generated report pairs. "
- "These are also displayed on the "
- "details page of a report.</p><p>Once you"
- " have found a report which you "
- "believe describes an item you have "
- "lost/found/borrowed, message the report author"
- " privately (using the contact details "
- "from the description, if provided) and"
- " arrange for pickup. When the case"
- " is resolved, both sides should "
- "delete the corresponding reports on "
- "their ends.</p>"
-
+"<p>If you have lost or found something, tap the <code>+</code> at the top"
+" to create a report. <strong>Items you have borrowed shall be marked "
+"<code>found</code>.</strong> In case you can't be easily reached by "
+"school email, please include contact details in the report "
+"description.</p><p>Browse reports to find ones of opposite type matching "
+"your item. Alternatively, use one of the two buttons above to view a list"
+" of automatically generated report pairs. These are also displayed on the"
+" details page of a report.</p><p>Once you have found a report which you "
+"believe describes an item you have lost/found/borrowed, message the "
+"report author privately (using the contact details from the description, "
+"if provided) and arrange for pickup. When the case is resolved, both "
+"sides should delete the corresponding reports on their ends.</p>"
 
 #: lostandfound/templates/index.html:30
 msgid "index.contact"
 msgstr ""
- "<p>For reporting issues or suggesting "
- "new features, open an issue on <a"
- " style='color: var(--primary);' target='_blank' "
- "href='https://github.com/entropy64t/LostAndFound_SchoolProject'>GitHub</a>."
- " To give feedback or for support, "
- "contact"
-
+"<p>For reporting issues or suggesting new features, open an issue on <a "
+"style='color: var(--primary);' target='_blank' "
+"href='https://github.com/entropy64t/LostAndFound_SchoolProject'>GitHub</a>."
+" To give feedback or for support, contact"
 
 #: lostandfound/templates/account/delete.html:24
 #: lostandfound/templates/login.html:30
@@ -291,13 +272,11 @@ msgid "All"
 msgstr ""
 
 #: lostandfound/templates/navbar.html:11 lostandfound/templates/new.html:37
-#: lostandfound/templates/report/index.html:19
 #: lostandfound/templates/report_render.html:30
 msgid "Lost"
 msgstr ""
 
 #: lostandfound/templates/navbar.html:14 lostandfound/templates/new.html:44
-#: lostandfound/templates/report/index.html:21
 #: lostandfound/templates/report_render.html:31
 msgid "Found"
 msgstr ""
@@ -329,12 +308,9 @@ msgstr ""
 #: lostandfound/templates/new.html:20
 msgid "index.short_instructions"
 msgstr ""
- "<strong>Items you have borrowed shall be"
- " marked <code>found</code>.</strong> In case "
- "you can't be easily reached by "
- "school email, please include contact "
- "details in the report description."
-
+"<strong>Items you have borrowed shall be marked "
+"<code>found</code>.</strong> In case you can't be easily reached by "
+"school email, please include contact details in the report description."
 
 #: lostandfound/templates/new.html:27
 #: lostandfound/templates/report/edit.html:19
@@ -374,7 +350,6 @@ msgstr ""
 
 #: lostandfound/templates/new.html:103
 #: lostandfound/templates/report/edit.html:80
-#: lostandfound/templates/report/index.html:53
 #: lostandfound/templates/report_render.html:47
 #: lostandfound/templates/report_render.html:122
 msgid "Suspected owner"
@@ -428,7 +403,6 @@ msgstr ""
 msgid "Filter by name or description"
 msgstr ""
 
-#: lostandfound/templates/report/index.html:35
 #: lostandfound/templates/report_render.html:9
 #: lostandfound/templates/report_render.html:101
 msgid "Colour"
@@ -450,17 +424,14 @@ msgstr ""
 msgid "Posted"
 msgstr ""
 
-#: lostandfound/templates/report/index.html:29
 #: lostandfound/templates/report_render.html:94
 msgid "Category"
 msgstr ""
 
-#: lostandfound/templates/report/index.html:43
 #: lostandfound/templates/report_render.html:110
 msgid "Last seen"
 msgstr ""
 
-#: lostandfound/templates/report/index.html:46
 #: lostandfound/templates/report_render.html:114
 msgid "common.at.location"
 msgstr "at"
@@ -604,46 +575,19 @@ msgid "The reset token is incorrect, has been used, or has expired"
 msgstr ""
 
 #: lostandfound/templates/report/edit.html:14
-#: lostandfound/templates/report/index.html:78
 msgid "Edit report"
 msgstr ""
 
 #: lostandfound/templates/report/edit.html:16
-#: lostandfound/templates/report/index.html:23
 msgid "by"
 msgstr ""
 
 #: lostandfound/templates/report/edit.html:16
-#: lostandfound/templates/report/index.html:23
 msgid "posted"
 msgstr ""
 
 #: lostandfound/templates/report/edit.html:126
 msgid "Save"
-msgstr ""
-
-#: lostandfound/templates/report/index.html:14
-msgid "Report details"
-msgstr ""
-
-#: lostandfound/templates/report/index.html:64
-msgid "No description provided"
-msgstr ""
-
-#: lostandfound/templates/report/index.html:71
-msgid "Retrieve at"
-msgstr ""
-
-#: lostandfound/templates/report/index.html:83
-msgid "Are you sure you want to delete this report"
-msgstr ""
-
-#: lostandfound/templates/report/index.html:84
-msgid "Delete report"
-msgstr ""
-
-#: lostandfound/templates/report/index.html:93
-msgid "Matches with this report"
 msgstr ""
 
 #: lostandfound/templates/verification/check.html:15
@@ -703,3 +647,22 @@ msgid ""
 "The entered email address doesn't belong to the appropriate\n"
 "                    domain"
 msgstr ""
+
+#~ msgid "Report details"
+#~ msgstr ""
+
+#~ msgid "No description provided"
+#~ msgstr ""
+
+#~ msgid "Retrieve at"
+#~ msgstr ""
+
+#~ msgid "Are you sure you want to delete this report"
+#~ msgstr ""
+
+#~ msgid "Delete report"
+#~ msgstr ""
+
+#~ msgid "Matches with this report"
+#~ msgstr ""
+
