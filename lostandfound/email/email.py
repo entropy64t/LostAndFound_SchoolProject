@@ -6,9 +6,16 @@ from email.mime.text import MIMEText
 
 from lostandfound.models import User
 
-from ..config import EMAIL_WHITELIST, USER_EMAIL_DOMAIN, FALLBACK_SENDER_ADDRESS, FALLBACK_SENDER_PASSWORD, APP_NAME
+from ..config import (
+    EMAIL_WHITELIST,
+    USER_EMAIL_DOMAIN,
+    FALLBACK_SENDER_ADDRESS,
+    FALLBACK_SENDER_PASSWORD,
+    APP_NAME,
+)
 from .email_config import (
     CONTACT_FULLNAME,
+    NOREPLY_FULLNAME,
     email_footer,
     otp_mail,
     otp_subject,
@@ -22,13 +29,15 @@ def verify_domain(email: str):
         return True
     return email.split("@")[1] == USER_EMAIL_DOMAIN
 
+
 port = 465
 context = ssl.create_default_context()
+
 
 def send_email(to: str, subject: str, content: str):
     try:
         params: resend.Emails.SendParams = {
-            "from": CONTACT_FULLNAME,
+            "from": NOREPLY_FULLNAME,
             "to": to,
             "subject": subject,
             "html": content,
@@ -39,14 +48,15 @@ def send_email(to: str, subject: str, content: str):
         with smtplib.SMTP_SSL("smtp.gmail.com", port, context=context) as mail_server:
             mail_server.login(FALLBACK_SENDER_ADDRESS, FALLBACK_SENDER_PASSWORD)
 
-            msg = MIMEMultipart('alternative')
-            msg['Subject'] = subject
-            msg['From'] = CONTACT_FULLNAME
-            msg['To'] = to
-            msg.attach(MIMEText(content, 'plain'))
-            msg.attach(MIMEText(content, 'html'))
+            msg = MIMEMultipart("alternative")
+            msg["Subject"] = subject
+            msg["From"] = NOREPLY_FULLNAME
+            msg["To"] = to
+            msg.attach(MIMEText(content, "plain"))
+            msg.attach(MIMEText(content, "html"))
 
             mail_server.send_message(msg, FALLBACK_SENDER_ADDRESS)
+
 
 def send_otp(to: str, account: User, otp_plaintext: str):
     send_email(

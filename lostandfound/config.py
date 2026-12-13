@@ -1,10 +1,12 @@
 import os
 
+from pathlib import Path
 from dotenv import load_dotenv
 
-basedir = os.path.abspath(os.path.dirname(__file__))
-print(os.path.join(basedir, "..", ".env"))
-load_dotenv(os.path.join(basedir, "..", ".env"), verbose=True)
+basedir = Path(__file__).resolve().parent
+
+# Load local .env if available.
+# load_dotenv(basedir.parent / ".env")
 
 # Flask application
 APP_NAME = "Roman"
