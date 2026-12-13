@@ -31,6 +31,7 @@ def score_single(target: Report, item: Report) -> int:
     - `target` == `item` => 0
     - `target` and `item` have the same report type => 0
     - `target` and `item` have different item category => 0
+    - item found before it has been lost => 0
     - Delta E distance for colour comparison
     - same `location` => 20
     - same `location.level` => 10
@@ -45,6 +46,13 @@ def score_single(target: Report, item: Report) -> int:
         return 0
     if target.category != item.category:
         return 0
+    if item.last_seen and target.last_seen:
+        if item.report_type == "lost" and target.report_type == "found":
+            if target.last_seen < item.last_seen:
+                return 0
+        else:
+            if item.last_seen < target.last_seen:
+                return 0
 
     colour_score = _colour_similarity(get_colour(target.colour), get_colour(item.colour))
 
