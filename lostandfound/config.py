@@ -6,7 +6,7 @@ from dotenv import load_dotenv
 basedir = Path(__file__).resolve().parent
 
 # Load local .env if available.
-# load_dotenv(basedir.parent / ".env")
+load_dotenv(basedir.parent / ".env")
 
 # Flask application
 APP_NAME = "Roman"

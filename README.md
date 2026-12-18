@@ -32,7 +32,7 @@ Read the below section for details on how to deploy for development. Then see [C
     - Setup Babel: compile messages.po (`$ pybabel compile -d lostandfound/translations`)
 3. Run the server
     - In a development environment, run directly from Flask:
-        - `$ flask --app lostandfound/app.py run`
+        - `$ flask --app app.py run`
     - In a production environment:
-        - Run the Gunicorn WSGI server: `$ gunicorn --bind 0.0.0.0:5000 lostandfound.app:app`
+        - Run the Gunicorn WSGI server: `$ gunicorn --bind 0.0.0.0:5000 app:app`
         - You can use a different port.
