@@ -9,7 +9,7 @@ basedir = Path(__file__).resolve().parent
 load_dotenv(basedir.parent / ".env")
 
 # Flask application
-APP_NAME = "Roman"
+APP_NAME = "Lost&Found"
 TIMEZONE = os.environ["TIMEZONE"]
 DB_URI = os.environ["DB_URI"]
 SECRET_KEY = os.environ["SECRET_KEY"]
