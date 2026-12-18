@@ -11,7 +11,7 @@ The sample list of rooms comes from [dominik-korsa/timetable](https://github.com
 Read the below section for details on how to deploy for development. Then see [CONTRIBUTING.md](https://github.com/entropy64t/LostAndFound_SchoolProject/tree/main?tab=contributing-ov-file).
 
 ## Deployment
-1. Configure the databse
+1. Configure the database
     - Install PostgreSQL on your system.
     - Customize `db_init/sample_categories.sql`, `db_init/sample_colours.sql`, `db_init/sample_grades.sql`, `db_init/sample_locations.sql` according to your needs. (The database schema is in `db_init/db_init.sql`.)
     - Replace the `postgres` database user's password in `useful_cmds/db_setup.sh` to match your set password. Or use any other PostgreSQL user with similar permissions.
