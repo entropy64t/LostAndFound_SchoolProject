@@ -11,6 +11,8 @@ COPY . .
 
 EXPOSE 5000
 
+RUN pybabel compile -d lostandfound/translations
+
 # debug cmd
 # CMD ["gunicorn", "app:app", "--bind", "0.0.0.0:8000", "--log-level", "debug", "--error-logfile", "-", "--capture-output"]
 CMD ["gunicorn", "--bind", "0.0.0.0:8000", "app:app"]

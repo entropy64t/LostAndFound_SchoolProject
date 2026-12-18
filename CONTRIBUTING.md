@@ -5,8 +5,8 @@ Consult [the deployment manual](https://github.com/entropy64t/LostAndFound_Schoo
 This project uses [Flask](https://flask.palletsprojects.com/en/stable/) for the backend, [Jinja](https://jinja.palletsprojects.com/en/stable/) to render HTML pages, [SQLAlchemy](https://www.sqlalchemy.org/) for interacting with the [PostgreSQL](https://www.postgresql.org/) database, and [Babel](https://babel.pocoo.org/en/latest/) for managing Polish translations.
 
 The project structure is as follows:
+- `/app.py` - the application's main
 - `/lostandfound/`
-    - `app.py` - the application's main
     - `routes.py` manages the root HTTP endpoint
     - `account/` - endpoints for the user account pages
     - `auth/` - endpoints for login, account creation and verification
