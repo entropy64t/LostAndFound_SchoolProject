@@ -249,7 +249,7 @@ msgstr "Wskazówka"
 msgid ""
 "Reports shown in bold are authored by you and are easier to spot in the "
 "match list."
-msgstr ""
+msgstr "Zgłoszenia stworzone przez Ciebie są pogrubione."
 
 #: lostandfound/templates/matches.html:63
 msgid "Lost item"

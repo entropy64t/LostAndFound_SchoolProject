@@ -182,7 +182,7 @@
 
 .report-filter {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, auto));
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
     gap: 12px;
     align-items: center;
     margin-bottom: 20px;
@@ -203,6 +203,7 @@
     background: #ffffff;
     border: 1px solid var(--gray-border);
     border-radius: 8px;
+    overflow: auto;
 }
 
 .report-filter select,
