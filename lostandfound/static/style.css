@@ -365,9 +365,14 @@ nav,
 
 .field-grid {
     display: grid;
-    grid-template-columns: max-content 200px;
+    grid-template-columns: repeat(2, minmax(100px, 320px));
     gap: 8px 10px;
     align-items: center;
+    overflow: auto;
+}
+
+#item_owner, #item_owner_grade {
+    width: fit-content !important;
 }
 
 .field-label {
