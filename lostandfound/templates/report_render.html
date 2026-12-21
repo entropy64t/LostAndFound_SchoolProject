@@ -42,7 +42,7 @@
             {% endfor %}
         </select>
     </label>
-    {% if request.endpoint != "lost" %}
+    {% if filter_suspected_owner %}
     <label>
         {{ lang("Suspected owner") }}:
         <select name="item_owner">
