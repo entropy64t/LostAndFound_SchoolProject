@@ -110,7 +110,7 @@ def new():
     )
 
 
-def render_reports(query: Query, template: str, view_all: bool = True):
+def render_reports(query: Query, template: str, view_all: bool = True, filter_suspected_owner: bool = True):
     if not current_user.account_verified or not current_user.is_authenticated:
         return redirect(url_for("index"))
 
@@ -156,6 +156,7 @@ def render_reports(query: Query, template: str, view_all: bool = True):
         selected_owner=selected_owner,
         selected_text=selected_text,
         view_all=view_all,
+        filter_suspected_owner=filter_suspected_owner,
         filter=True,
         org_timezone=org_timezone,
         user_list=verified_users
@@ -176,7 +177,7 @@ def all():
 @login_required
 def lost():
     return render_reports(
-        select(Report).filter_by(report_type="lost"), "lost.html", view_all=False
+        select(Report).filter_by(report_type="lost"), "lost.html", view_all=False, filter_suspected_owner=False
     )
 
 
