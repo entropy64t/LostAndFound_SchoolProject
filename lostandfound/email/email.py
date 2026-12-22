@@ -1,5 +1,6 @@
 import resend
 import smtplib, ssl
+import html
 from email.message import EmailMessage
 from email.mime.multipart import MIMEMultipart
 from email.mime.text import MIMEText
@@ -59,18 +60,23 @@ def send_email(to: str, subject: str, content: str):
 
 
 def send_otp(to: str, account: User, otp_plaintext: str):
+    otp_safe = html.escape(otp_plaintext)
+    safe_name = html.escape(account.display_name)
+    safe_email = html.escape(account.email)
     send_email(
         to,
         otp_subject().substitute(otp=otp_plaintext, appname=APP_NAME),
-        otp_mail().substitute(otp=otp_plaintext, appname=APP_NAME)
-        + email_footer().substitute(name=account.display_name, email=account.email),
+        otp_mail().substitute(otp=otp_safe, appname=APP_NAME)
+        + email_footer().substitute(name=safe_name, email=safe_email),
     )
 
 
 def send_pwreset(to: str, account: User, reset_link: str):
+    safe_name = html.escape(account.display_name)
+    safe_email = html.escape(account.email)
     send_email(
         to,
         pwreset_subject().substitute(appname=APP_NAME),
         pwreset_mail().substitute(link=reset_link, appname=APP_NAME)
-        + email_footer().substitute(name=account.display_name, email=account.email),
+        + email_footer().substitute(name=safe_name, email=safe_email),
     )
